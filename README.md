@@ -6,8 +6,8 @@
 
 Fill in the team details before submission:
 
-1. Name: ____________________  Student ID: ____________________
-2. Name: ____________________  Student ID: ____________________
+1. Name: _Abdailah Ali farag ______  Student ID: ___25030519_________________
+2. Name: _____Ahmad Shady______  Student ID: ____25030133________________
 3. Name: ____________________  Student ID: ____________________
 4. Name: ____________________  Student ID: ____________________
 5. Name: ____________________  Student ID: ____________________
