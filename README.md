@@ -4,16 +4,16 @@
 
 ## Team information
 
-Fill in the team details before submission:
+Team details:
 
-1. Name: _Abdailah Ali farag ______  Student ID: ___25030519_________________
-2. Name: _____Ahmad Shady______  Student ID: ____25030133________________
+1. Name: Abdailah Ali Farag  Student ID: 25030519
+2. Name: Ahmad Shady  Student ID: 25030133
 3. Name: ____________________  Student ID: ____________________
 4. Name: ____________________  Student ID: ____________________
 5. Name: ____________________  Student ID: ____________________
 
-Group: ____________________
-Team leader ID to enter in the Team column: ____________________
+Group: 2
+Team leader ID: 25030519
 
 ## Project idea
 
@@ -58,6 +58,12 @@ g++ -std=c++11 -Wall -Wextra -pedantic hospital_patient_queue.cpp -o hospital_pa
 
 Run the resulting executable.
 
+## Project files
+
+- [Project report](Project_Report_Updated.pdf)
+- [Presentation](Hospital_Patient_Queue_Presentation_v2.pptx)
+- [Public GitHub repository](https://github.com/abdullahmahmoud1249-sys/hospital-patient-queue-system)
+
 ## Presentation split for two presenters
 
 - **Presenter 1:** the problem and design, `Patient` and `PatientList`, registration, search, edit, delete, and linked-list complexity.
@@ -67,4 +73,4 @@ Both presenters should be ready to explain the full program and answer questions
 
 ## Team-size requirement from the instructions
 
-The project sheet requires an official team of 4 to 5 students. The presentation split above is for two presenters; complete the team details to match the course requirement before submission.
+The project sheet requires an official team of 4 to 5 students. The presentation split above is for two presenters; add the remaining team members' names and student IDs before submission.
